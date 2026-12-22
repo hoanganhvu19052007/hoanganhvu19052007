@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="64" viewBox="0 0 320 64" role="img" aria-label="Vietnam Live Clock GMT+7">
+  <defs>
+    <linearGradient id="rgbBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF0080" />
+      <stop offset="33%" stop-color="#7928CA" />
+      <stop offset="66%" stop-color="#00D4FF" />
+      <stop offset="100%" stop-color="#00FF88" />
+    </linearGradient>
+    <clipPath id="digitClip">
+      <rect x="0" y="0" width="320" height="36" />
+    </clipPath>
+  </defs>
+  <style>
+    .bg { fill: #0D1117; stroke: url(#rgbBorder); stroke-width: 2; }
+    .label { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 700; fill: #94A3B8; letter-spacing: 1px; }
+    .tz { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 700; fill: #00FF88; }
+    .digit { font-family: 'Consolas', 'Courier New', monospace; font-size: 26px; font-weight: 700; fill: #00D4FF; }
+    .colon { font-family: 'Consolas', 'Courier New', monospace; font-size: 26px; font-weight: 700; fill: #FF0080; animation: blink 1s steps(2, start) infinite; }
+    .dot { fill: #00FF88; animation: pulse 1s ease-in-out infinite alternate; }
+    .hh { animation: roll24 86400s steps(24, end) infinite; animation-delay: -40115s; }
+    .m1 { animation: roll6 3600s steps(6, end) infinite; animation-delay: -515s; }
+    .m2 { animation: roll10 600s steps(10, end) infinite; animation-delay: -515s; }
+    .s1 { animation: roll6 60s steps(6, end) infinite; animation-delay: -35s; }
+    .s2 { animation: roll10 10s steps(10, end) infinite; animation-delay: -5s; }
+    @keyframes roll10 { from { transform: translateY(0px); } to { transform: translateY(-360px); } }
+    @keyframes roll6  { from { transform: translateY(0px); } to { transform: translateY(-216px); } }
+    @keyframes roll24 { from { transform: translateY(0px); } to { transform: translateY(-864px); } }
+    @keyframes blink  { 0% { opacity: 1; } 100% { opacity: 0.25; } }
+    @keyframes pulse  { from { opacity: 0.4; } to { opacity: 1; } }
+  </style>
+
+  <rect x="1" y="1" width="318" height="62" rx="10" class="bg" />
+  <circle cx="20" cy="18" r="4" class="dot" />
+  <text x="30" y="22" class="label">GIỜ VIỆT NAM • LIVE</text>
+  <text x="258" y="22" class="tz">GMT+7</text>
+
+  <g transform="translate(0, 24)" clip-path="url(#digitClip)">
+    <g class="hh">
+      <text x="96" y="26" text-anchor="middle" class="digit">00</text>
+      <text x="96" y="62" text-anchor="middle" class="digit">01</text>
+      <text x="96" y="98" text-anchor="middle" class="digit">02</text>
+      <text x="96" y="134" text-anchor="middle" class="digit">03</text>
+      <text x="96" y="170" text-anchor="middle" class="digit">04</text>
+      <text x="96" y="206" text-anchor="middle" class="digit">05</text>
+      <text x="96" y="242" text-anchor="middle" class="digit">06</text>
+      <text x="96" y="278" text-anchor="middle" class="digit">07</text>
+      <text x="96" y="314" text-anchor="middle" class="digit">08</text>
+      <text x="96" y="350" text-anchor="middle" class="digit">09</text>
+      <text x="96" y="386" text-anchor="middle" class="digit">10</text>
+      <text x="96" y="422" text-anchor="middle" class="digit">11</text>
+      <text x="96" y="458" text-anchor="middle" class="digit">12</text>
+      <text x="96" y="494" text-anchor="middle" class="digit">13</text>
+      <text x="96" y="530" text-anchor="middle" class="digit">14</text>
+      <text x="96" y="566" text-anchor="middle" class="digit">15</text>
+      <text x="96" y="602" text-anchor="middle" class="digit">16</text>
+      <text x="96" y="638" text-anchor="middle" class="digit">17</text>
+      <text x="96" y="674" text-anchor="middle" class="digit">18</text>
+      <text x="96" y="710" text-anchor="middle" class="digit">19</text>
+      <text x="96" y="746" text-anchor="middle" class="digit">20</text>
+      <text x="96" y="782" text-anchor="middle" class="digit">21</text>
+      <text x="96" y="818" text-anchor="middle" class="digit">22</text>
+      <text x="96" y="854" text-anchor="middle" class="digit">23</text>
+    </g>
+    <text x="124" y="25" text-anchor="middle" class="colon">:</text>
+    <g class="m1">
+      <text x="144" y="26" text-anchor="middle" class="digit">0</text>
+      <text x="144" y="62" text-anchor="middle" class="digit">1</text>
+      <text x="144" y="98" text-anchor="middle" class="digit">2</text>
+      <text x="144" y="134" text-anchor="middle" class="digit">3</text>
+      <text x="144" y="170" text-anchor="middle" class="digit">4</text>
+      <text x="144" y="206" text-anchor="middle" class="digit">5</text>
+    </g>
+    <g class="m2">
+      <text x="162" y="26" text-anchor="middle" class="digit">0</text>
+      <text x="162" y="62" text-anchor="middle" class="digit">1</text>
+      <text x="162" y="98" text-anchor="middle" class="digit">2</text>
+      <text x="162" y="134" text-anchor="middle" class="digit">3</text>
+      <text x="162" y="170" text-anchor="middle" class="digit">4</text>
+      <text x="162" y="206" text-anchor="middle" class="digit">5</text>
+      <text x="162" y="242" text-anchor="middle" class="digit">6</text>
+      <text x="162" y="278" text-anchor="middle" class="digit">7</text>
+      <text x="162" y="314" text-anchor="middle" class="digit">8</text>
+      <text x="162" y="350" text-anchor="middle" class="digit">9</text>
+    </g>
+    <text x="182" y="25" text-anchor="middle" class="colon">:</text>
+    <g class="s1">
+      <text x="202" y="26" text-anchor="middle" class="digit">0</text>
+      <text x="202" y="62" text-anchor="middle" class="digit">1</text>
+      <text x="202" y="98" text-anchor="middle" class="digit">2</text>
+      <text x="202" y="134" text-anchor="middle" class="digit">3</text>
+      <text x="202" y="170" text-anchor="middle" class="digit">4</text>
+      <text x="202" y="206" text-anchor="middle" class="digit">5</text>
+    </g>
+    <g class="s2">
+      <text x="220" y="26" text-anchor="middle" class="digit">0</text>
+      <text x="220" y="62" text-anchor="middle" class="digit">1</text>
+      <text x="220" y="98" text-anchor="middle" class="digit">2</text>
+      <text x="220" y="134" text-anchor="middle" class="digit">3</text>
+      <text x="220" y="170" text-anchor="middle" class="digit">4</text>
+      <text x="220" y="206" text-anchor="middle" class="digit">5</text>
+      <text x="220" y="242" text-anchor="middle" class="digit">6</text>
+      <text x="220" y="278" text-anchor="middle" class="digit">7</text>
+      <text x="220" y="314" text-anchor="middle" class="digit">8</text>
+      <text x="220" y="350" text-anchor="middle" class="digit">9</text>
+    </g>
+  </g>
+</svg>
