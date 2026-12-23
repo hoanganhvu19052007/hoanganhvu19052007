@@ -79,9 +79,9 @@
         &nbsp;
         <img src="https://img.shields.io/badge/🌡️_MÙA-%C4%90%C3%B4ng%20%E2%9D%84%EF%B8%8F-FF6B35?style=flat-square&labelColor=0D1117" alt="Season" />
         <br/><br/>
-        <p><i>🌙 <b>Cú đêm coding!</b> Đừng quên giữ gìn sức khỏe và nghỉ ngơi hợp lý nhé!</i></p>
-        <p>💡 "It's not a bug — it's an undocumented feature." — <b>Anonymous</b></p>
-        <sub style="color: #94A3B8;">⚡ Tự động đồng bộ mỗi giờ qua GitHub Actions • Đồng bộ lần cuối: <b>23/12/2026 03:11:08 (GMT+7)</b></sub>
+        <p><i>🌅 <b>Chào buổi sáng!</b> Chúc bạn một ngày mới tràn đầy năng lượng & sáng tạo!</i></p>
+        <p>💡 "Code is like humor. When you have to explain it, it's bad." — <b>Cory House</b></p>
+        <sub style="color: #94A3B8;">⚡ Tự động đồng bộ mỗi giờ qua GitHub Actions • Đồng bộ lần cuối: <b>23/12/2026 07:59:20 (GMT+7)</b></sub>
       </td>
     </tr>
   </table>
