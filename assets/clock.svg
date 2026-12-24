@@ -17,11 +17,11 @@
     .digit { font-family: 'Consolas', 'Courier New', monospace; font-size: 26px; font-weight: 700; fill: #00D4FF; }
     .colon { font-family: 'Consolas', 'Courier New', monospace; font-size: 26px; font-weight: 700; fill: #FF0080; animation: blink 1s steps(2, start) infinite; }
     .dot { fill: #00FF88; animation: pulse 1s ease-in-out infinite alternate; }
-    .hh { animation: roll24 86400s steps(24, end) infinite; animation-delay: -60467s; }
-    .m1 { animation: roll6 3600s steps(6, end) infinite; animation-delay: -2867s; }
-    .m2 { animation: roll10 600s steps(10, end) infinite; animation-delay: -467s; }
-    .s1 { animation: roll6 60s steps(6, end) infinite; animation-delay: -47s; }
-    .s2 { animation: roll10 10s steps(10, end) infinite; animation-delay: -7s; }
+    .hh { animation: roll24 86400s steps(24, end) infinite; animation-delay: -86370s; }
+    .m1 { animation: roll6 3600s steps(6, end) infinite; animation-delay: -3570s; }
+    .m2 { animation: roll10 600s steps(10, end) infinite; animation-delay: -570s; }
+    .s1 { animation: roll6 60s steps(6, end) infinite; animation-delay: -30s; }
+    .s2 { animation: roll10 10s steps(10, end) infinite; animation-delay: 0s; }
     @keyframes roll10 { from { transform: translateY(0px); } to { transform: translateY(-360px); } }
     @keyframes roll6  { from { transform: translateY(0px); } to { transform: translateY(-216px); } }
     @keyframes roll24 { from { transform: translateY(0px); } to { transform: translateY(-864px); } }
