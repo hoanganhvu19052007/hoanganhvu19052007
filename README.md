@@ -79,9 +79,9 @@
         &nbsp;
         <img src="https://img.shields.io/badge/🌡️_MÙA-%C4%90%C3%B4ng%20%E2%9D%84%EF%B8%8F-FF6B35?style=flat-square&labelColor=0D1117" alt="Season" />
         <br/><br/>
-        <p><i>🌙 <b>Cú đêm coding!</b> Đừng quên giữ gìn sức khỏe và nghỉ ngơi hợp lý nhé!</i></p>
-        <p>💡 "The only way to do great work is to love what you do." — <b>Steve Jobs</b></p>
-        <sub style="color: #94A3B8;">⚡ Tự động đồng bộ mỗi giờ qua GitHub Actions • Đồng bộ lần cuối: <b>24/12/2026 04:01:53 (GMT+7)</b></sub>
+        <p><i>🌅 <b>Chào buổi sáng!</b> Chúc bạn một ngày mới tràn đầy năng lượng & sáng tạo!</i></p>
+        <p>💡 "First, solve the problem. Then, write the code." — <b>John Johnson</b></p>
+        <sub style="color: #94A3B8;">⚡ Tự động đồng bộ mỗi giờ qua GitHub Actions • Đồng bộ lần cuối: <b>24/12/2026 09:12:32 (GMT+7)</b></sub>
       </td>
     </tr>
   </table>
