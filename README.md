@@ -79,9 +79,9 @@
         &nbsp;
         <img src="https://img.shields.io/badge/🌡️_MÙA-%C4%90%C3%B4ng%20%E2%9D%84%EF%B8%8F-FF6B35?style=flat-square&labelColor=0D1117" alt="Season" />
         <br/><br/>
-        <p><i>☀️ <b>Chào buổi chiều!</b> Chúc bạn làm việc hiệu quả & giải quyết bài toán mượt mà!</i></p>
-        <p>💡 "Code is like humor. When you have to explain it, it's bad." — <b>Cory House</b></p>
-        <sub style="color: #94A3B8;">⚡ Tự động đồng bộ mỗi giờ qua GitHub Actions • Đồng bộ lần cuối: <b>31/12/2026 14:39:40 (GMT+7)</b></sub>
+        <p><i>🌆 <b>Chào buổi tối!</b> Chúc bạn có thời gian thư giãn tuyệt vời!</i></p>
+        <p>💡 "Any fool can write code that a computer can understand. Good programmers write code that humans can understand." — <b>Martin Fowler</b></p>
+        <sub style="color: #94A3B8;">⚡ Tự động đồng bộ mỗi giờ qua GitHub Actions • Đồng bộ lần cuối: <b>31/12/2026 22:56:59 (GMT+7)</b></sub>
       </td>
     </tr>
   </table>
