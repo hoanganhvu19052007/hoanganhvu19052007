@@ -75,13 +75,13 @@
         <br/><br/>
         <img src="https://img.shields.io/badge/🟢_TRẠNG_THÁI-ĐANG_HOẠT_ĐỘNG-00FF88?style=flat-square&labelColor=0D1117" alt="Live Status" />
         &nbsp;
-        <img src="https://img.shields.io/badge/📅_NGÀY-Th%E1%BB%A9%20S%C3%A1u%2C%2001%2F01%2F2027-7928CA?style=flat-square&labelColor=0D1117" alt="Date" />
+        <img src="https://img.shields.io/badge/📅_NGÀY-Th%E1%BB%A9%20B%E1%BA%A3y%2C%2002%2F01%2F2027-7928CA?style=flat-square&labelColor=0D1117" alt="Date" />
         &nbsp;
         <img src="https://img.shields.io/badge/🌡️_MÙA-%C4%90%C3%B4ng%20%E2%9D%84%EF%B8%8F-FF6B35?style=flat-square&labelColor=0D1117" alt="Season" />
         <br/><br/>
-        <p><i>☀️ <b>Chào buổi chiều!</b> Chúc bạn làm việc hiệu quả & giải quyết bài toán mượt mà!</i></p>
-        <p>💡 "Code is like humor. When you have to explain it, it's bad." — <b>Cory House</b></p>
-        <sub style="color: #94A3B8;">⚡ Tự động đồng bộ mỗi giờ qua GitHub Actions • Đồng bộ lần cuối: <b>01/01/2027 17:38:53 (GMT+7)</b></sub>
+        <p><i>🌙 <b>Cú đêm coding!</b> Đừng quên giữ gìn sức khỏe và nghỉ ngơi hợp lý nhé!</i></p>
+        <p>💡 "Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away." — <b>Antoine de Saint-Exupéry</b></p>
+        <sub style="color: #94A3B8;">⚡ Tự động đồng bộ mỗi giờ qua GitHub Actions • Đồng bộ lần cuối: <b>02/01/2027 01:42:08 (GMT+7)</b></sub>
       </td>
     </tr>
   </table>
